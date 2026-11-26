@@ -366,12 +366,11 @@ multi-institution tenancy. One core flow, working end to end.
 ## Team
 
 <!-- TEAM:START -->
-| | Name | Contribution |
-|---|---|---|
-| 1 | Zeyad Wael | Agent core, retrieval, guardrails, UI |
-| 2 | _(name)_ | _(role)_ |
-| 3 | _(name)_ | _(role)_ |
-| 4 | _(name)_ | _(role)_ |
+Zeyad Kandil ·  ·  · 
+| 1 | Zeyad Kandil      |
+| 2 | Maxime Kerger     |
+| 3 | Berk Ateşlap      |
+| 4 | Angelica Corbalán |
 <!-- TEAM:END -->
 
 ---
