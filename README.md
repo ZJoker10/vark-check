@@ -366,11 +366,10 @@ multi-institution tenancy. One core flow, working end to end.
 ## Team
 
 <!-- TEAM:START -->
-Zeyad Kandil ·  ·  · 
-| 1 | Zeyad Kandil      |
-| 2 | Maxime Kerger     |
-| 3 | Berk Ateşlap      |
-| 4 | Angelica Corbalán |
+**| 1 | Zeyad Kandil      |**
+**| 2 | Maxime Kerger     |**
+**| 3 | Berk Ateşlap      |**
+**| 4 | Angelica Corbalán |**
 <!-- TEAM:END -->
 
 ---
