@@ -1,5 +1,7 @@
 # 🧪 VARK Check
 
+[![CI](https://github.com/ZJoker10/vark-check/actions/workflows/ci.yml/badge.svg)](https://github.com/ZJoker10/vark-check/actions/workflows/ci.yml)
+
 **An AI study agent that tests learning preferences instead of assuming them.**
 
 Most students believe they are "visual" or "auditory" learners, and study
